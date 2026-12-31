@@ -1,4 +1,5 @@
-import type { LocaleResourceBundle, Plugin, TemplateResolver } from 'sanity';
+import type { Plugin, TemplateResolver } from 'sanity';
+import type { LocaleResourceBundle } from 'sanity/i18n';
 import type { RequireAllOrNone } from 'type-fest';
 
 import type { DefineListItem } from '@/factories/defineListItem';

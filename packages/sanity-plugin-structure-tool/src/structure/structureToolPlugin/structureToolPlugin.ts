@@ -1,4 +1,5 @@
-import { defineLocaleResourceBundle, definePlugin } from 'sanity';
+import { definePlugin } from 'sanity';
+import { defineLocaleResourceBundle } from 'sanity/i18n';
 import { structureTool } from 'sanity/structure';
 
 import { constants } from '@/constants';
@@ -8,7 +9,7 @@ import { helpers } from '@/factories/helpers';
 import { structure } from '@/structure/structure/structure';
 import { templates } from '@/structure/templates/templates';
 
-import type { LocaleResourceBundle } from 'sanity';
+import type { LocaleResourceBundle } from 'sanity/i18n';
 
 import type {
   StructureToolPluginOutput,
